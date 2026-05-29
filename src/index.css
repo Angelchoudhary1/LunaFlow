@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans transition-colors duration-500 overflow-x-hidden;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+}
+
+/* Custom Themes and CSS Variable Configurations */
+:root {
+  --bg-gradient: linear-gradient(135deg, #fff5f7 0%, #ffebe6 50%, #fffbf8 100%);
+  --panel-bg: rgba(255, 255, 255, 0.65);
+  --panel-border: rgba(255, 182, 193, 0.3);
+  --text-primary: #1e1215;
+  --text-secondary: #4a2e36;
+  --color-accent: #ff4070;
+  --color-accent-light: #ffccd4;
+  --shadow-premium: 0 12px 40px -10px rgba(255, 182, 193, 0.25);
+  --glow-color: rgba(255, 64, 112, 0.15);
+  --companion-accent: #ffd1dc;
+}
+
+.theme-pink {
+  --bg-gradient: linear-gradient(135deg, #fff2f5 0%, #ffebf0 40%, #fff7fa 100%);
+  --panel-bg: rgba(255, 255, 255, 0.7);
+  --panel-border: rgba(255, 107, 139, 0.2);
+  --text-primary: #1a0e12;
+  --text-secondary: #3d1f28;
+  --color-accent: #ff4070;
+  --color-accent-light: #ffccd4;
+  --shadow-premium: 0 12px 35px -8px rgba(255, 64, 112, 0.18);
+  --glow-color: rgba(255, 64, 112, 0.2);
+  --companion-accent: #ffd1dc;
+}
+
+.theme-lavender {
+  --bg-gradient: linear-gradient(135deg, #f6f5ff 0%, #edeaff 50%, #f9f8ff 100%);
+  --panel-bg: rgba(255, 255, 255, 0.65);
+  --panel-border: rgba(148, 131, 255, 0.25);
+  --text-primary: #1a1433;
+  --text-secondary: #342a5e;
+  --color-accent: #7357ff;
+  --color-accent-light: #dbd6ff;
+  --shadow-premium: 0 12px 35px -8px rgba(115, 87, 255, 0.18);
+  --glow-color: rgba(115, 87, 255, 0.2);
+  --companion-accent: #e0dbff;
+}
+
+.theme-night {
+  --bg-gradient: linear-gradient(135deg, #0b0816 0%, #141026 50%, #1f1a3a 100%);
+  --panel-bg: rgba(20, 16, 38, 0.75);
+  --panel-border: rgba(148, 131, 255, 0.15);
+  --text-primary: #f6f5ff;
+  --text-secondary: #bab1ff;
+  --color-accent: #9483ff;
+  --color-accent-light: #2b244d;
+  --shadow-premium: 0 12px 40px -5px rgba(0, 0, 0, 0.6);
+  --glow-color: rgba(148, 131, 255, 0.3);
+  --companion-accent: #4f4582;
+}
+
+.theme-pastel {
+  --bg-gradient: linear-gradient(135deg, #fffdf8 0%, #fef8f0 40%, #eefbf4 100%);
+  --panel-bg: rgba(255, 255, 255, 0.75);
+  --panel-border: rgba(255, 229, 217, 0.5);
+  --text-primary: #261e16;
+  --text-secondary: #4d3f32;
+  --color-accent: #ff8b70;
+  --color-accent-light: #ffe5d9;
+  --shadow-premium: 0 12px 35px -8px rgba(255, 139, 112, 0.15);
+  --glow-color: rgba(255, 139, 112, 0.15);
+  --companion-accent: #ffe5d9;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: var(--text-primary);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow-premium);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s ease;
+}
+
+.theme-night .glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-color-primary {
+  color: var(--text-primary);
+}
+
+.text-color-secondary {
+  color: var(--text-secondary);
+}
+
+.bg-accent-color {
+  background-color: var(--color-accent);
+}
+
+.border-accent-color {
+  border-color: var(--color-accent);
+}
+
+/* Beautiful Interactive Hover Effects */
+.interactive-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px -5px var(--glow-color);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--panel-border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Custom UI utilities */
+.glow-text {
+  text-shadow: 0 0 10px var(--glow-color);
+}
+
+.circle-fill-path {
+  transition: stroke-dashoffset 1s ease-in-out;
+}
+
+/* Animated sparkles for streaks & badges */
+.sparkle-slow {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(3deg);
+  }
+}
+
+/* Sound Wave bars */
+.sound-bar {
+  display: inline-block;
+  width: 3px;
+  height: 10px;
+  background-color: var(--color-accent);
+  margin: 0 2px;
+  border-radius: 2px;
+  animation: sound-bounce 0.8s ease-in-out infinite alternate;
+}
+
+.sound-bar:nth-child(2) {
+  animation-delay: 0.2s;
+  height: 15px;
+}
+
+.sound-bar:nth-child(3) {
+  animation-delay: 0.4s;
+  height: 8px;
+}
+
+.sound-bar:nth-child(4) {
+  animation-delay: 0.1s;
+  height: 18px;
+}
+
+@keyframes sound-bounce {
+  0% { transform: scaleY(0.4); }
+  100% { transform: scaleY(1); }
+}
+
+.bg-theme-main {
+  background: var(--bg-gradient);
+}
+
+/* ── Global Text Contrast Fix ── */
+/* Boost opacity on all text-bearing elements so nothing is invisible */
+.glass-panel p,
+.glass-panel span,
+.glass-panel li,
+.glass-panel div,
+.glass-panel h1,
+.glass-panel h2,
+.glass-panel h3,
+.glass-panel h4,
+.glass-panel h5,
+.glass-panel h6,
+.glass-panel label {
+  color: var(--text-primary);
+}
+
+/* Override opacity utilities that cause invisible text */
+.glass-panel .opacity-60 {
+  opacity: 0.85;
+}
+
+.glass-panel .opacity-50 {
+  opacity: 0.75;
+}
+
+.glass-panel .opacity-40 {
+  opacity: 0.7;
+}
+
+/* Ensure secondary text is always readable */
+.text-color-secondary {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+/* Fix slate-400 and slate-300 text to be darker for readability */
+.glass-panel .text-slate-400 {
+  color: #475569;
+}
+
+.glass-panel .text-slate-300 {
+  color: #525e6e;
+}
+
