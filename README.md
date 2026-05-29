@@ -1,16 +1,107 @@
-# React + Vite
+# 🌸 LunaFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**LunaFlow** is an AI-powered period tracker and emotional wellness platform designed to help women understand, track, and care for their health throughout every cycle phase.
 
-Currently, two official plugins are available:
+Unlike traditional period tracking apps, LunaFlow combines cycle tracking, emotional wellness, personalized AI insights, partner support, and wellness tools into one beautiful experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+### 🩸 Smart Cycle Tracking
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Period tracking
+* Ovulation prediction
+* Fertile window calculation
+* Cycle history
 
-## Expanding the ESLint configuration
+### 😊 Mood & Symptom Tracking
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Mood logging
+* Cramp tracking
+* Stress monitoring
+* Energy level tracking
+* Sleep quality tracking
+
+### 🤖 AI Wellness Companion
+
+* Personalized cycle insights
+* Emotional support assistant
+* Smart reminders
+* Wellness recommendations
+
+### 🍫 Personalized Craving System
+
+* Learns user preferences
+* Tracks comfort foods
+* Craving predictions
+* Personalized recommendations
+
+### 💑 Partner Support Portal
+
+* Dedicated partner dashboard
+* Mood and wellness updates
+* Care suggestions
+* Support reminders
+
+### 📊 Advanced Analytics
+
+* Cycle trends
+* Mood analysis
+* Symptom reports
+* Health insights
+* Interactive charts
+
+### 🔒 Privacy First
+
+* Secure authentication
+* Partner connection system
+* Privacy controls
+* Secret disguise mode
+
+## 🚀 Tech Stack
+
+### Frontend
+
+* React.js
+* Vite
+* Tailwind CSS
+* Framer Motion
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB
+
+### Authentication
+
+* Firebase Authentication / JWT
+
+### Payments
+
+* Razorpay
+
+## 📱 Pages
+
+* Home
+* Login / Signup
+* User Dashboard
+* Partner Dashboard
+* Calendar Tracker
+* Mood & Symptoms
+* AI Assistant
+* Analytics
+* Premium Subscription
+* Emergency Support
+* Settings
+
+## 🎯 Mission
+
+LunaFlow aims to create a safe, supportive, and emotionally intelligent wellness platform where women feel understood, cared for, and empowered.
+
+## 💖 Made with Love
+
+Built to support women's health, wellness, and emotional well-being.
+
